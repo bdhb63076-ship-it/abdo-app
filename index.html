@@ -3,610 +3,389 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0F172A">
-<title>دولة الأورشاليم المستقلة | الحكومة الرقمية</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101812">
+<title>دومنة عبده</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#0b1224;color:#f8fafc;font-family:Cairo,sans-serif}
-.gold{color:#D4AF37}
-.goldbg{background:#D4AF37;color:#111827}
-.panel{background:#17243b;border:1px solid #34415a;border-radius:17px}
-input,select,textarea{width:100%;background:#0d172b;color:white;border:1px solid #3b4962;border-radius:10px;padding:12px;font-family:inherit;outline:none}
-input:focus,select:focus,textarea:focus{border-color:#D4AF37}
-button{cursor:pointer;font-family:inherit}
-.btn{padding:11px 17px;border-radius:10px;font-weight:bold}
-.btn-gold{background:#D4AF37;color:#111827}
-.btn-blue{background:#2563eb;color:white}
-.btn-green{background:#15803d;color:white}
-.btn-red{background:#991b1b;color:white}
-.muted{color:#9caec5}
-.navbtn{padding:10px 13px;border-radius:10px;background:#1e2d46;color:#dce5f5;font-size:13px}
-.navbtn.active{background:#D4AF37;color:#111827;font-weight:bold}
-.section{display:none}
-.section.active{display:block}
-.doc{background:#fff;color:#172033;border:5px double #c19a32;border-radius:8px;padding:20px;text-align:center;position:relative;overflow:hidden}
-.doc h2{color:#96711d;font-size:23px;font-weight:900}
-.doc .seal{width:75px;height:75px;border:3px double #b58c2c;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:15px auto;color:#a17a20;font-size:27px}
-.doc .docphoto{width:100px;height:120px;object-fit:cover;border:3px solid #bd983c;border-radius:7px}
-.docrow{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #ddd;padding:9px 0;text-align:right;font-size:13px}
-.docrow b{color:#96711d}
-.avatar{width:85px;height:85px;border-radius:50%;object-fit:cover;border:3px solid #D4AF37}
-.badge{display:inline-block;padding:4px 10px;border-radius:20px;font-size:11px;background:#334155;color:#e2e8f0}
-.cardicon{font-size:28px;color:#D4AF37;margin-bottom:12px}
-@media print{
-body{background:white!important;color:black!important}
-body *{visibility:hidden!important}
-#printArea,#printArea *{visibility:visible!important}
-#printArea{display:block!important;position:absolute;left:0;top:0;width:100%;padding:15px}
-.doc{border:5px double #a17a20!important;min-height:550px}
-.no-print{display:none!important}
-}
+body{margin:0;background:radial-gradient(circle at top,#293b2b,#101812 75%);color:#fff;font-family:Cairo,sans-serif;min-height:100vh}
+button,input{font-family:inherit}
+button{cursor:pointer}
+.page{display:none;max-width:520px;margin:auto;padding:18px 15px 90px;min-height:100vh}
+.page.active{display:block}
+.logo{text-align:center;padding:20px}
+.logo h1{font-size:42px;color:#edc66d;margin:0;text-shadow:0 3px 12px #000}
+.logo p{color:#c5b58e;font-size:13px}
+.panel{background:linear-gradient(145deg,#26382b,#17231a);border:1px solid #9a783c;border-radius:20px;padding:17px;margin:14px 0;box-shadow:0 8px 25px #0005}
+h2{color:#edc66d;font-size:22px}
+.field{width:100%;padding:14px;border-radius:12px;background:#0c1710;border:1px solid #75633f;color:white;font-size:16px;margin:8px 0;outline:none}
+.btn{width:100%;padding:13px;border:0;border-radius:13px;background:linear-gradient(135deg,#f5d88f,#bd8734);font-size:16px;font-weight:900;color:#21180a;margin:6px 0}
+.green{background:linear-gradient(135deg,#239b5b,#105c37);color:white}
+.dark{background:#29372c;color:white;border:1px solid #75633f}
+.back{background:none;color:#edc66d;font-size:15px;padding:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.menu{padding:20px 8px;background:linear-gradient(145deg,#263a2c,#17251b);border:1px solid #80683b;border-radius:17px;color:white;text-align:center}
+.menu b{display:block;color:#edc66d;font-size:16px}
+.menu span{font-size:29px}
+.muted{color:#b7b9a9;font-size:12px}
+.header{display:flex;justify-content:space-between;align-items:center}
+.avatar{width:50px;height:50px;border-radius:50%;background:#bd913e;display:grid;place-items:center;font-size:25px;color:#15120b}
+.code{font-size:43px;color:#edc66d;text-align:center;letter-spacing:12px;direction:ltr}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.slot{padding:17px 5px;text-align:center;border:1px dashed #a98b50;background:#111b13;border-radius:12px;min-height:75px;font-size:12px}
+.friend{display:flex;justify-content:space-between;align-items:center;padding:10px;border-bottom:1px solid #ffffff20}
+.table{min-height:350px;background:radial-gradient(ellipse,#286541,#103c29);border:9px solid #704923;border-radius:25px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 0 0 30px #0008}
+.seat{text-align:center;color:#f2d58e;font-size:12px}
+.tiles{display:flex;flex-wrap:wrap;gap:5px;justify-content:center}
+.tile{display:flex;align-items:center;background:#f5edda;color:#171717;border-radius:6px;border:1px solid #c4b89d;padding:7px 3px;font-weight:900;direction:ltr;box-shadow:0 3px 5px #0006}
+.tile span{padding:0 5px}
+.hand .tile{cursor:pointer;font-size:19px}
+.hand .tile:active{transform:translateY(-6px)}
+.status{text-align:center;color:#b9d3bd;font-size:12px;margin:12px}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#101a13;border-top:1px solid #80683b;display:flex;justify-content:space-around;padding:12px;z-index:5}
+.nav button{background:none;color:#e5d7b5;font-size:11px}
+.nav span{display:block;font-size:20px}
+.hidden{display:none!important}
 </style>
 </head>
 <body>
 
-<!-- HEADER -->
-<header class="panel rounded-none border-x-0 border-t-0 p-4 sticky top-0 z-50">
-<div class="max-w-6xl mx-auto flex justify-between items-center gap-3">
-<div class="flex items-center gap-3">
-<div class="w-12 h-12 rounded-full goldbg flex items-center justify-center text-2xl">🏛️</div>
-<div>
-<h1 class="font-black text-base md:text-xl gold">دولة الأورشاليم المستقلة</h1>
-<p class="text-xs muted">الحكومة الرقمية • بوابة المواطنين</p>
-</div>
-</div>
-<div id="userHeader" class="text-xs text-right muted">زائر</div>
-</div>
-</header>
-
-<!-- HERO -->
-<section class="text-center py-12 px-5 bg-gradient-to-b from-blue-950 to-transparent">
-<div class="text-5xl mb-4">👑</div>
-<div class="badge mb-4">المنظومة الوطنية الرقمية</div>
-<h2 class="text-3xl md:text-5xl font-black gold mb-4">أهلاً بكم في دولة الأورشاليم</h2>
-<p class="text-slate-300 max-w-2xl mx-auto text-sm md:text-base leading-8">
-دولة رقمية مستقلة في إدارتها الداخلية، تجمع المواطنين في منظومة واحدة من الهوية والخدمات والوزارات والانتخابات.
-</p>
-<div class="mt-6 flex justify-center gap-3 flex-wrap">
-<button class="btn btn-gold" onclick="showSection('register')">إنشاء هوية مواطن</button>
-<button class="btn bg-slate-700 text-white" onclick="showSection('profile')">ملفي الشخصي</button>
-</div>
+<section id="login" class="page active">
+ <div class="logo"><h1>♛ دومنة عبده</h1><p>اللعبة الشعبية الأصيلة</p></div>
+ <div class="panel" style="margin-top:60px">
+  <h2 style="text-align:center">أهلاً بيك يا بطل</h2>
+  <p class="muted" style="text-align:center">اكتب اسمك وابدأ اللعب</p>
+  <input id="username" class="field" placeholder="اسم اللاعب">
+  <button class="btn" onclick="login()">دخول اللعبة</button>
+ </div>
 </section>
 
-<!-- NAVIGATION -->
-<nav class="max-w-6xl mx-auto px-4 py-4 flex gap-2 overflow-x-auto no-print">
-<button class="navbtn active" onclick="showSection('home',this)">الرئيسية</button>
-<button class="navbtn" onclick="showSection('register',this)">التسجيل</button>
-<button class="navbtn" onclick="showSection('profile',this)">ملفي</button>
-<button class="navbtn" onclick="showSection('documents',this)">وثائقي</button>
-<button class="navbtn" onclick="showSection('citizens',this)">السجل المدني</button>
-<button class="navbtn" onclick="showSection('ministries',this)">الوزارات</button>
-<button class="navbtn" onclick="showSection('elections',this)">الانتخابات</button>
-<button class="navbtn" onclick="showSection('messages',this)">المراسلات</button>
-<button class="navbtn" onclick="showSection('ministerPanel',this)">لوحة الوزير</button>
+<section id="home" class="page">
+ <div class="header">
+  <div style="display:flex;align-items:center;gap:10px">
+   <div class="avatar">♛</div>
+   <div><b id="playerName">عبده</b><div class="muted">لاعب دومنة</div></div>
+  </div>
+  <div style="color:#edc66d">🪙 <span id="balance">0</span></div>
+ </div>
+ <div class="logo"><h1>دومنة عبده</h1><p>العب مع أصحابك وتحدى العالم</p></div>
+ <div class="panel" style="text-align:center">
+  <div style="font-size:65px">🀄</div>
+  <h2>مستعد للمباراة؟</h2>
+  <button class="btn green" onclick="show('private')">🔐 غرفة خاصة</button>
+  <button class="btn" onclick="show('friends')">👥 الأصدقاء</button>
+ </div>
+ <div class="grid">
+  <button class="menu" onclick="show('friends')"><span>👥</span><b>الأصدقاء</b></button>
+  <button class="menu" onclick="show('private')"><span>🔐</span><b>الغرف الخاصة</b></button>
+  <button class="menu" onclick="show('tournaments')"><span>🏆</span><b>البطولات</b></button>
+  <button class="menu" onclick="show('shop')"><span>🛍️</span><b>المتجر</b></button>
+ </div>
+</section>
+
+<section id="friends" class="page">
+ <button class="back" onclick="show('home')">← الرئيسية</button>
+ <h2>👥 الأصدقاء</h2>
+ <div class="panel">
+  <input id="friendName" class="field" placeholder="اسم الصديق">
+  <button class="btn" onclick="addFriend()">إضافة</button>
+  <div id="friendsList"></div>
+ </div>
+</section>
+
+<section id="private" class="page">
+ <button class="back" onclick="show('home')">← الرئيسية</button>
+ <h2>🔐 الغرف الخاصة</h2>
+ <div class="panel">
+  <h3>إنشاء غرفة</h3>
+  <p class="muted">أنشئ غرفة وشارك كودها مع ثلاثة أصدقاء.</p>
+  <button class="btn" onclick="createRoom()">إنشاء غرفة جديدة</button>
+ </div>
+ <div class="panel">
+  <h3>دخول غرفة</h3>
+  <input id="roomInput" class="field" maxlength="4" inputmode="numeric" placeholder="كود الغرفة من 4 أرقام">
+  <button class="btn green" onclick="joinRoom()">دخول الغرفة</button>
+ </div>
+ <div class="status" id="connection">جاري الاتصال...</div>
+</section>
+
+<section id="waiting" class="page">
+ <button class="back" onclick="leaveRoom()">← خروج</button>
+ <h2>🏠 غرفة الدومنة</h2>
+ <div class="panel">
+  <p class="muted" style="text-align:center">كود الغرفة - شاركه مع أصدقائك</p>
+  <div class="code" id="roomCode">0000</div>
+  <button class="btn" onclick="copyCode()">📋 نسخ الكود</button>
+  <h3>اللاعبون</h3>
+  <div class="slots" id="slots"></div>
+  <button class="btn green" id="readyButton" onclick="toggleReady()">أنا جاهز ✓</button>
+  <button class="btn" onclick="startGame()">بدء المباراة</button>
+ </div>
+ <p class="status" id="roomStatus"></p>
+</section>
+
+<section id="game" class="page">
+ <button class="back" onclick="show('home')">← الرئيسية</button>
+ <h2 style="text-align:center">🀄 طاولة الدومنة</h2>
+ <div class="panel">
+  <div class="seat" id="opponentTop">اللاعب الثالث</div>
+  <div class="table">
+   <div class="seat" id="opponentLeft">اللاعب الثاني</div>
+   <div class="tiles" id="board"></div>
+   <div class="seat" id="opponentRight">اللاعب الرابع</div>
+   <div class="seat" id="turnInfo">دورك</div>
+  </div>
+ </div>
+ <div class="panel">
+  <h3>أحجارك</h3>
+  <div id="hand" class="tiles hand"></div>
+  <button class="btn dark" onclick="passTurn()">تمرير الدور</button>
+  <div class="status" id="gameStatus"></div>
+ </div>
+</section>
+
+<section id="tournaments" class="page">
+ <button class="back" onclick="show('home')">← الرئيسية</button>
+ <h2>🏆 البطولات</h2>
+ <div class="panel"><h3>بطولة الأبطال</h3><p class="muted">نظام المجموعات والتأهل لدور 16.</p></div>
+</section>
+
+<section id="shop" class="page">
+ <button class="back" onclick="show('home')">← الرئيسية</button>
+ <h2>🛍️ المتجر</h2>
+ <div class="panel"><h3>مظاهر الطاولة</h3><p class="muted">المتجر قيد التجهيز.</p></div>
+</section>
+
+<nav class="nav hidden" id="nav">
+ <button onclick="show('home')"><span>🏠</span>الرئيسية</button>
+ <button onclick="show('friends')"><span>👥</span>الأصدقاء</button>
+ <button onclick="show('private')"><span>🔐</span>الغرف</button>
+ <button onclick="show('shop')"><span>🛍️</span>المتجر</button>
 </nav>
 
-<main class="max-w-6xl mx-auto px-4 pb-16">
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+import {getAuth,signInAnonymously,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js";
+import {getDatabase,ref,set,get,update,onValue,runTransaction,remove} from "https://www.gstatic.com/firebasejs/11.6.0/firebase-database.js";
 
-<!-- HOME -->
-<section id="home" class="section active">
-<h3 class="text-2xl font-black gold mb-5">🏛️ مؤسسات الدولة</h3>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-<div class="panel p-5 text-center"><div class="cardicon">🪪</div><b>الهوية الوطنية</b><p class="text-xs muted mt-2">بطاقة رقمية لكل مواطن</p></div>
-<div class="panel p-5 text-center"><div class="cardicon">📘</div><b>جواز الدولة</b><p class="text-xs muted mt-2">جواز رمزي للمواطن</p></div>
-<div class="panel p-5 text-center"><div class="cardicon">📜</div><b>السجل المدني</b><p class="text-xs muted mt-2">شهادات الميلاد والبيانات</p></div>
-<div class="panel p-5 text-center"><div class="cardicon">🗳️</div><b>الانتخابات</b><p class="text-xs muted mt-2">اختيار الوزراء بالتصويت</p></div>
-<div class="panel p-5 text-center"><div class="cardicon">🌿</div><b>وزارة البيئة والخدمات</b><p class="text-xs muted mt-2">الخدمات العامة والبيئة</p></div>
-<div class="panel p-5 text-center"><div class="cardicon">❤️</div><b>وزارة التكافل</b><p class="text-xs muted mt-2">المساعدة والتعاون</p></div>
-<div class="panel p-5 text-center"><div class="cardicon">⚽</div><b>وزارة الأنشطة</b><p class="text-xs muted mt-2">الرياضة والفعاليات</p></div>
-<div class="panel p-5 text-center"><div class="cardicon">💻</div><b>وزارة الإعلام والتطوير</b><p class="text-xs muted mt-2">التقنية والإعلام</p></div>
-</div>
-<div class="panel p-6 mt-6">
-<h3 class="gold font-bold text-xl mb-3">📢 إعلان الدولة</h3>
-<p class="text-sm text-slate-300 leading-8">
-تقوم المنظومة على المشاركة والتعاون والانتخاب. لكل مواطن هوية رقمية، ولكل وزارة اختصاص واضح، وتدار الخدمات من خلال المؤسسات الأربع.
-</p>
-</div>
-</section>
-
-<!-- REGISTER -->
-<section id="register" class="section">
-<div class="panel p-6 max-w-2xl mx-auto">
-<h2 class="text-2xl gold font-black mb-2">🪪 تسجيل مواطن جديد</h2>
-<p class="muted text-sm mb-6">أنشئ ملفك المدني واحصل على وثائقك الرمزية.</p>
-<form id="registerForm" class="space-y-4">
-<div><label class="text-sm">الاسم الكامل</label><input id="regName" required maxlength="60" placeholder="اكتب اسمك الكامل"></div>
-<div><label class="text-sm">تاريخ الميلاد</label><input id="regDob" type="date" required></div>
-<div><label class="text-sm">مكان الميلاد</label><input id="regBirthPlace" required placeholder="مكان الميلاد"></div>
-<div><label class="text-sm">صورة شخصية</label><input id="regPhoto" type="file" accept="image/*" required></div>
-<div class="text-xs muted">ارفع صورة واضحة، وستظهر في بطاقتك وجوازك.</div>
-<button class="btn btn-gold w-full">إنشاء ملف المواطن</button>
-</form>
-</div>
-</section>
-
-<!-- PROFILE -->
-<section id="profile" class="section">
-<h2 class="text-2xl gold font-black mb-5">👤 ملف المواطن</h2>
-<div id="profileContent" class="panel p-6 text-center">سجّل بياناتك أولاً.</div>
-</section>
-
-<!-- DOCUMENTS -->
-<section id="documents" class="section">
-<h2 class="text-2xl gold font-black mb-5">📚 وثائق المواطن</h2>
-<div class="flex flex-wrap gap-2 mb-5 no-print">
-<button class="btn btn-gold" onclick="renderDocument('id')">بطاقة الهوية</button>
-<button class="btn btn-gold" onclick="renderDocument('passport')">جواز الدولة</button>
-<button class="btn btn-gold" onclick="renderDocument('birth')">شهادة الميلاد</button>
-<button class="btn bg-slate-700 text-white" onclick="printDocument()">طباعة / حفظ PDF</button>
-</div>
-<div id="printArea"><div id="documentView" class="text-center muted p-10">اختر الوثيقة لعرضها.</div></div>
-<p class="text-xs muted mt-4 no-print">هذه وثائق رمزية خاصة بالمشروع، وليست مستندات حكومية أو وثائق سفر رسمية.</p>
-</section>
-
-<!-- CITIZENS -->
-<section id="citizens" class="section">
-<h2 class="text-2xl gold font-black mb-5">📋 السجل المدني</h2>
-<div class="panel p-4 mb-4">
-<input id="citizenSearch" placeholder="ابحث بالاسم أو رقم الهوية..." oninput="renderCitizens()">
-</div>
-<div id="citizensList" class="grid md:grid-cols-2 gap-3"></div>
-</section>
-
-<!-- MINISTRIES -->
-<section id="ministries" class="section">
-<h2 class="text-2xl gold font-black mb-5">🏛️ الوزارات الأربع</h2>
-<div id="ministriesList" class="grid md:grid-cols-2 gap-4"></div>
-</section>
-
-<!-- ELECTIONS -->
-<section id="elections" class="section">
-<div class="panel p-6">
-<h2 class="text-2xl gold font-black mb-2">🗳️ الانتخابات العامة</h2>
-<p class="text-sm muted mb-4">ترشح لمنصب وزير في إحدى الوزارات الأربع، وقدم برنامجك للمواطنين.</p>
-<div class="bg-slate-900 rounded-xl p-4 mb-6 text-center">
-<div class="text-xs muted">الوقت المتبقي للجولة الانتخابية</div>
-<div id="timer" class="text-3xl gold font-black mt-2">24:00:00</div>
-</div>
-<form id="candidateForm" class="space-y-3 mb-8">
-<label class="text-sm">اسم المرشح</label>
-<input id="candidateName" readonly placeholder="يجب إنشاء ملف مواطن أولاً">
-<label class="text-sm">الوزارة</label>
-<select id="candidateMinistry">
-<option>وزارة البيئة والخدمات</option>
-<option>وزارة التكافل الاجتماعي</option>
-<option>وزارة الأنشطة والتعاون</option>
-<option>وزارة الإعلام والتطوير</option>
-</select>
-<label class="text-sm">البرنامج الانتخابي</label>
-<textarea id="candidateProgram" rows="3" required placeholder="اكتب خطتك لخدمة المواطنين"></textarea>
-<button class="btn btn-gold w-full">تقديم طلب الترشح</button>
-</form>
-<h3 class="gold font-bold mb-4">المرشحون</h3>
-<div id="candidatesList" class="space-y-3"></div>
-<button id="nextElectionBtn" class="btn btn-blue mt-5 hidden" onclick="startNewElection()">بدء جولة انتخابية جديدة</button>
-</div>
-</section>
-
-<!-- MESSAGES -->
-<section id="messages" class="section">
-<div class="panel p-6 max-w-3xl mx-auto">
-<h2 class="text-2xl gold font-black mb-2">✉️ مراسلات الوزارات</h2>
-<p class="text-sm muted mb-5">أرسل طلبك إلى الوزارة المختصة وتابع الرد.</p>
-<form id="messageForm" class="space-y-3">
-<label class="text-sm">الوزارة المستقبلة</label>
-<select id="messageMinistry">
-<option>وزارة البيئة والخدمات</option>
-<option>وزارة التكافل الاجتماعي</option>
-<option>وزارة الأنشطة والتعاون</option>
-<option>وزارة الإعلام والتطوير</option>
-</select>
-<label class="text-sm">موضوع الرسالة</label>
-<input id="messageSubject" required maxlength="100" placeholder="موضوع الطلب">
-<label class="text-sm">تفاصيل الرسالة</label>
-<textarea id="messageBody" rows="4" required maxlength="2000" placeholder="اكتب رسالتك للوزارة..."></textarea>
-<button class="btn btn-gold w-full">إرسال إلى الوزارة</button>
-</form>
-<h3 class="gold font-bold mt-8 mb-4">رسائلي والردود</h3>
-<div id="myMessages" class="space-y-3"></div>
-</div>
-</section>
-
-<!-- MINISTER PANEL -->
-<section id="ministerPanel" class="section">
-<div class="panel p-6">
-<h2 class="text-2xl gold font-black mb-2">👑 لوحة الوزير</h2>
-<p class="text-sm muted mb-5">هذه اللوحة مخصصة للوزير الفائز في الوزارة المرتبطة بحسابه.</p>
-<div id="ministerContent">يجب تسجيل الدخول باسم الوزير المنتخب لعرض الطلبات.</div>
-</div>
-</section>
-
-</main>
-
-<footer class="border-t border-slate-700 text-center p-6 text-xs muted">
-دولة الأورشاليم المستقلة • الحكومة الرقمية • تصميم وتطوير عبده
-<p class="mt-2">مشروع افتراضي غير تابع لأي حكومة أو دولة معترف بها.</p>
-</footer>
-
-<script>
-const K={
-citizens:'ors_state_citizens_v1',
-user:'ors_state_user_v1',
-candidates:'ors_state_candidates_v1',
-votes:'ors_state_votes_v1',
-ministers:'ors_state_ministers_v1',
-messages:'ors_state_messages_v1',
-end:'ors_state_election_end_v1',
-finished:'ors_state_finished_v1'
+/* ضع بيانات Firebase الخاصة بك هنا */
+const firebaseConfig = {
+ apiKey:"YOUR_API_KEY",
+ authDomain:"YOUR_PROJECT.firebaseapp.com",
+ databaseURL:"https://YOUR_PROJECT-default-rtdb.firebaseio.com",
+ projectId:"YOUR_PROJECT",
+ storageBucket:"YOUR_PROJECT.appspot.com",
+ messagingSenderId:"YOUR_SENDER_ID",
+ appId:"YOUR_APP_ID"
 };
 
-const MINISTRIES=[
-{name:'وزارة البيئة والخدمات',icon:'🌿',desc:'الخدمات العامة والبيئة والنظافة والتشجير.'},
-{name:'وزارة التكافل الاجتماعي',icon:'❤️',desc:'التعاون الاجتماعي والفعاليات والمبادرات.'},
-{name:'وزارة الأنشطة والتعاون',icon:'⚽',desc:'الرياضة والأنشطة والفعاليات العامة.'},
-{name:'وزارة الإعلام والتطوير',icon:'💻',desc:'التقنية والإعلام والتطوير الرقمي.'}
-];
+const configured = firebaseConfig.apiKey !== "YOUR_API_KEY";
+let app,auth,db,user=null,roomId=null,roomData=null,unsubscribe=null;
+let myName=localStorage.getItem('domino_name')||'';
+let friends=JSON.parse(localStorage.getItem('domino_friends')||'[]');
+let ready=false;
 
-function get(key,def){
-try{
-let x=localStorage.getItem(key);
-return x===null?def:JSON.parse(x);
-}catch(e){return def}
+const $=id=>document.getElementById(id);
+function show(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ $(id).classList.add('active');
+ $('nav').classList.toggle('hidden',id==='login');
+ refresh();
 }
-function put(key,val){localStorage.setItem(key,JSON.stringify(val))}
-function esc(s){
-return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-}
-let citizens=get(K.citizens,[]);
-let currentId=localStorage.getItem(K.user)||null;
-let candidates=get(K.candidates,[]);
-let votes=get(K.votes,{});
-let ministers=get(K.ministers,{});
-let messages=get(K.messages,[]);
-let timerInterval=null;
-
-function currentCitizen(){return citizens.find(c=>c.id===currentId)||null}
-function currentMinisterMinistry(){
-let u=currentCitizen();
-if(!u)return null;
-return MINISTRIES.find(m=>ministers[m.name]&&ministers[m.name].name===u.name)||null;
-}
-
-function showSection(id,btn){
-document.querySelectorAll('.section').forEach(x=>x.classList.remove('active'));
-document.getElementById(id).classList.add('active');
-document.querySelectorAll('.navbtn').forEach(x=>x.classList.remove('active'));
-if(btn)btn.classList.add('active');
-refresh();
-window.scrollTo({top:0,behavior:'smooth'});
-}
-
 function refresh(){
-renderHeader();
-renderProfile();
-renderCitizens();
-renderMinistries();
-renderCandidates();
-renderMyMessages();
-renderMinisterPanel();
-document.getElementById('candidateName').value=currentCitizen()?.name||'';
+ $('playerName').textContent=myName;
+ $('friendsList').innerHTML=friends.map(f=>`<div class="friend">${escapeHTML(f)}</div>`).join('');
 }
-
-function renderHeader(){
-let u=currentCitizen();
-document.getElementById('userHeader').innerHTML=u?
-`<div class="gold font-bold">${esc(u.name)}</div><button onclick="logout()" class="text-xs text-red-300">تسجيل الخروج</button>`:
-'زائر • <button onclick="showSection(\'register\')" class="gold">إنشاء حساب</button>';
+function escapeHTML(s){
+ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
-
-function logout(){
-currentId=null;
-localStorage.removeItem(K.user);
-refresh();
-alert('تم تسجيل الخروج');
-}
-
-document.getElementById('registerForm').addEventListener('submit',async e=>{
-e.preventDefault();
-let name=document.getElementById('regName').value.trim();
-let dob=document.getElementById('regDob').value;
-let place=document.getElementById('regBirthPlace').value.trim();
-let file=document.getElementById('regPhoto').files[0];
-if(!name||!dob||!place||!file)return;
-if(file.size>2*1024*1024){alert('حجم الصورة يجب ألا يتجاوز 2 ميجابايت');return}
-if(citizens.some(c=>c.name.toLowerCase()===name.toLowerCase())){
-alert('يوجد ملف مواطن بهذا الاسم بالفعل على هذا الجهاز.');return;
-}
-let photo=await new Promise((resolve,reject)=>{
-let reader=new FileReader();
-reader.onload=()=>resolve(reader.result);
-reader.onerror=reject;
-reader.readAsDataURL(file);
-});
-let id='OR-'+Date.now().toString().slice(-8)+'-'+Math.floor(100+Math.random()*900);
-let passport='OSP-'+Date.now().toString().slice(-8);
-let citizen={
-id,name,dob,place,photo,passport,
-created:new Date().toISOString()
+window.login=async()=>{
+ const n=$('username').value.trim();
+ if(n.length<2)return alert('اكتب اسمًا صحيحًا');
+ myName=n;localStorage.setItem('domino_name',n);
+ if(!configured)return alert('أضف بيانات Firebase أولًا لتشغيل الاتصال.');
+ try{await signInAnonymously(auth)}catch(e){alert('تعذر الاتصال: '+e.message)}
 };
-citizens.push(citizen);
-put(K.citizens,citizens);
-currentId=id;
-localStorage.setItem(K.user,id);
-e.target.reset();
-refresh();
-showSection('profile');
-alert('تم إنشاء ملف المواطن بنجاح!');
-});
-
-function renderProfile(){
-let u=currentCitizen();
-let el=document.getElementById('profileContent');
-if(!u){el.innerHTML='سجّل بياناتك أولاً لإنشاء ملف المواطن.';return}
-el.innerHTML=`
-<img src="${u.photo}" class="avatar mx-auto mb-3">
-<h3 class="text-2xl gold font-black">${esc(u.name)}</h3>
-<span class="badge mt-2">مواطن مسجل في المنظومة الرقمية</span>
-<div class="grid md:grid-cols-2 gap-3 text-right mt-6">
-<div class="bg-slate-900 p-3 rounded-lg text-sm">رقم الهوية: <b class="gold">${esc(u.id)}</b></div>
-<div class="bg-slate-900 p-3 rounded-lg text-sm">رقم الجواز: <b class="gold">${esc(u.passport)}</b></div>
-<div class="bg-slate-900 p-3 rounded-lg text-sm">تاريخ الميلاد: ${esc(u.dob)}</div>
-<div class="bg-slate-900 p-3 rounded-lg text-sm">مكان الميلاد: ${esc(u.place)}</div>
-</div>
-<button class="btn btn-gold mt-5" onclick="showSection('documents')">عرض وثائقي</button>`;
+window.addFriend=()=>{
+ const n=$('friendName').value.trim();
+ if(n.length<2)return alert('اكتب اسم الصديق');
+ if(n===myName)return alert('لا يمكنك إضافة نفسك');
+ if(friends.includes(n))return alert('الاسم موجود');
+ friends.push(n);localStorage.setItem('domino_friends',JSON.stringify(friends));
+ $('friendName').value='';refresh();
+};
+function makeCode(){return String(Math.floor(1000+Math.random()*9000))}
+window.createRoom=async()=>{
+ if(!user)return alert('سجل الدخول بعد إعداد Firebase');
+ for(let i=0;i<10;i++){
+  const code=makeCode();
+  const r=ref(db,'rooms/'+code);
+  const result=await runTransaction(r,current=>{
+   if(current!==null)return;
+   return {host:user.uid,createdAt:Date.now(),status:'waiting',players:{[user.uid]:{name:myName,ready:false,seat:0}}};
+  });
+  if(result.committed){await enterRoom(code);return}
+ }
+ alert('تعذر إنشاء غرفة، حاول مرة أخرى');
+};
+window.joinRoom=async()=>{
+ const code=$('roomInput').value.trim();
+ if(!/^\d{4}$/.test(code))return alert('اكتب كودًا صحيحًا');
+ const r=ref(db,'rooms/'+code);
+ const result=await runTransaction(r,room=>{
+  if(!room||room.status!=='waiting')return;
+  room.players=room.players||{};
+  if(room.players[user.uid])return room;
+  if(Object.keys(room.players).length>=4)return;
+  const seat=Object.keys(room.players).length;
+  room.players[user.uid]={name:myName,ready:false,seat};
+  return room;
+ });
+ if(!result.committed)return alert('الغرفة غير موجودة أو ممتلئة أو بدأت المباراة');
+ await enterRoom(code);
+};
+async function enterRoom(code){
+ roomId=code;
+ $('roomCode').textContent=code;
+ if(unsubscribe)unsubscribe();
+ unsubscribe=onValue(ref(db,'rooms/'+code),snap=>{
+  roomData=snap.val();
+  if(!roomData){alert('الغرفة انتهت');show('home');return}
+  renderRoom();
+  if(roomData.status==='playing')show('game');
+ });
+ show('waiting');
 }
-
-function renderDocument(type){
-let u=currentCitizen();
-if(!u){alert('أنشئ ملف مواطن أولاً');return}
-let html='';
-let title='',sub='';
-if(type==='id'){title='بطاقة الهوية الوطنية الرقمية';sub='DIGITAL CITIZEN ID'}
-if(type==='passport'){title='جواز دولة الأورشاليم';sub='ORSHALIM DIGITAL PASSPORT'}
-if(type==='birth'){title='شهادة ميلاد رمزية';sub='CIVIL REGISTRY CERTIFICATE'}
-let image=(type==='birth'?'':`<img src="${u.photo}" class="docphoto mx-auto mb-3">`);
-let fields=`
-<div class="docrow"><b>الاسم الكامل</b><span>${esc(u.name)}</span></div>
-<div class="docrow"><b>رقم الهوية</b><span>${esc(u.id)}</span></div>
-<div class="docrow"><b>تاريخ الميلاد</b><span>${esc(u.dob)}</span></div>
-<div class="docrow"><b>مكان الميلاد</b><span>${esc(u.place)}</span></div>`;
-if(type==='passport'){
-fields+=`<div class="docrow"><b>رقم الجواز</b><span>${esc(u.passport)}</span></div>
-<div class="docrow"><b>تاريخ الإصدار</b><span>${new Date(u.created).toLocaleDateString('ar-EG')}</span></div>
-<div class="docrow"><b>النوع</b><span>وثيقة رقمية رمزية</span></div>`;
+function renderRoom(){
+ if(!roomData)return;
+ const ps=Object.values(roomData.players||{}).sort((a,b)=>a.seat-b.seat);
+ $('slots').innerHTML='';
+ for(let i=0;i<4;i++){
+  const p=ps[i];
+  const d=document.createElement('div');d.className='slot';
+  d.textContent=p?'👤 '+p.name+(p.ready?' ✓':''):'➕ في انتظار لاعب';
+  $('slots').append(d);
+ }
+ $('roomStatus').textContent=ps.length+' / 4 لاعبين';
 }
-if(type==='birth'){
-fields+=`<div class="docrow"><b>رقم الشهادة</b><span>BC-${esc(u.id)}</span></div>
-<div class="docrow"><b>السجل</b><span>السجل المدني الرقمي</span></div>`;
+window.toggleReady=async()=>{
+ if(!roomId)return;
+ ready=!ready;
+ await update(ref(db,'rooms/'+roomId+'/players/'+user.uid),{ready});
+ $('readyButton').textContent=ready?'إلغاء الجاهزية':'أنا جاهز ✓';
+};
+window.startGame=async()=>{
+ if(!roomId||roomData.host!==user.uid)return alert('صاحب الغرفة فقط يبدأ المباراة');
+ const ps=Object.values(roomData.players||{});
+ if(ps.length!==4)return alert('نحتاج أربعة لاعبين');
+ if(!ps.every(p=>p.ready))return alert('كل اللاعبين لازم يكونوا جاهزين');
+ const deck=[];
+ for(let a=0;a<=6;a++)for(let b=a;b<=6;b++)deck.push([a,b]);
+ for(let i=deck.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [deck[i],deck[j]]=[deck[j],deck[i]];
+ }
+ const players=Object.entries(roomData.players).sort((a,b)=>a[1].seat-b[1].seat);
+ const hands={};
+ players.forEach(([uid],i)=>hands[uid]=deck.slice(i*7,(i+1)*7));
+ await update(ref(db,'rooms/'+roomId),{
+  status:'playing',
+  game:{hands,board:[],turn:players[0][0],passes:0,winner:null,startedAt:Date.now()}
+ });
+};
+function renderGame(){
+ if(!roomData?.game)return;
+ const g=roomData.game;
+ const board=$('board');board.innerHTML='';
+ g.board.forEach(t=>board.append(tileElement(t,false)));
+ const myHand=g.hands?.[user.uid]||[];
+ $('hand').innerHTML='';
+ myHand.forEach((t,i)=>{
+  const el=tileElement(t,true);el.onclick=()=>playTile(i);$('hand').append(el);
+ });
+ const ps=Object.entries(roomData.players||{}).sort((a,b)=>a[1].seat-b[1].seat);
+ ps.forEach(([uid,p],i)=>{
+  if(uid===user.uid)return;
+  const target=['opponentTop','opponentLeft','opponentRight'][Math.max(0,i-(ps.findIndex(x=>x[0]===user.uid)+1)+3)%3];
+  $(target).textContent=p.name+' · '+(g.hands?.[uid]?.length??0)+' حجر';
+ });
+ $('turnInfo').textContent=g.winner?'انتهت المباراة':g.turn===user.uid?'دورك الآن':'انتظر دور اللاعب الآخر';
+ $('gameStatus').textContent=g.winner?'الفائز: '+(roomData.players[g.winner]?.name||''): 'الأحجار المتبقية: '+myHand.length;
 }
-html=`
-<div class="doc">
-<div class="text-sm font-black tracking-widest text-amber-800">${sub}</div>
-<div class="seal">🏛️</div>
-<h2>${title}</h2>
-<div class="text-xs text-amber-800 mt-1 mb-5">دولة الأورشاليم المستقلة • المنظومة المدنية الرمزية</div>
-${image}
-${fields}
-<div class="seal mt-5">✦</div>
-<div class="flex justify-between text-xs mt-5 gap-3">
-<div>توقيع السجل المدني<br><b>إدارة السجل المدني</b></div>
-<div>ختم الدولة<br><b>الأورشاليم</b></div>
-</div>
-<div class="text-xs mt-6 text-slate-500">وثيقة رمزية داخل المشروع الرقمي وليست مستنداً حكومياً رسمياً.</div>
-</div>`;
-document.getElementById('documentView').innerHTML=html;
+function tileElement(t){
+ const d=document.createElement('div');d.className='tile';
+ const a=document.createElement('span');a.textContent=t[0]||'–';
+ const b=document.createElement('span');b.textContent=t[1]||'–';
+ d.append(a,b);return d;
 }
-function printDocument(){
-if(!currentCitizen()){alert('أنشئ ملف مواطن أولاً');return}
-if(!document.getElementById('documentView').querySelector('.doc')){
-renderDocument('id');
+async function playTile(index){
+ const r=ref(db,'rooms/'+roomId+'/game');
+ const snap=await get(r);const g=snap.val();
+ if(!g||g.turn!==user.uid||g.winner)return;
+ const hand=g.hands[user.uid];
+ const tile=hand[index];
+ if(!tile)return;
+ let placed=null;
+ if(!g.board.length)placed={tile,side:'right'};
+ else{
+  const left=g.board[0][0],right=g.board[g.board.length-1][1];
+  if(tile[0]===left)placed={tile:[tile[1],tile[0]],side:'left'};
+  else if(tile[1]===left)placed={tile,side:'left'};
+  else if(tile[0]===right)placed={tile,side:'right'};
+  else if(tile[1]===right)placed={tile:[tile[1],tile[0]],side:'right'};
+ }
+ if(!placed)return alert('الحجر لا يناسب طرفي السلسلة');
+ hand.splice(index,1);
+ if(placed.side==='left')g.board.unshift(placed.tile);else g.board.push(placed.tile);
+ g.passes=0;
+ if(hand.length===0)g.winner=user.uid;
+ else g.turn=nextPlayer(g.turn);
+ await update(r,g);
 }
-window.print();
+function nextPlayer(uid){
+ const ps=Object.entries(roomData.players).sort((a,b)=>a[1].seat-b[1].seat);
+ const i=ps.findIndex(x=>x[0]===uid);
+ return ps[(i+1)%ps.length][0];
 }
-
-function renderCitizens(){
-let q=(document.getElementById('citizenSearch')?.value||'').toLowerCase();
-let list=citizens.filter(c=>c.name.toLowerCase().includes(q)||c.id.toLowerCase().includes(q));
-document.getElementById('citizensList').innerHTML=list.length?list.map(c=>`
-<div class="panel p-4 flex items-center gap-3">
-<img src="${c.photo}" class="w-14 h-14 rounded-full object-cover border-2 border-yellow-600">
-<div><b>${esc(c.name)}</b><p class="text-xs muted mt-1">${esc(c.id)}</p></div>
-</div>`).join(''):'<div class="panel p-5 text-sm muted">لا يوجد مواطنون مطابقون للبحث.</div>';
+window.passTurn=async()=>{
+ const r=ref(db,'rooms/'+roomId+'/game');
+ const snap=await get(r);const g=snap.val();
+ if(!g||g.turn!==user.uid||g.winner)return;
+ const hand=g.hands[user.uid];
+ const left=g.board.length?g.board[0][0]:null;
+ const right=g.board.length?g.board[g.board.length-1][1]:null;
+ if(hand.some(t=>!g.board.length||t.includes(left)||t.includes(right)))
+  return alert('لديك حجر يمكن لعبه');
+ g.passes=(g.passes||0)+1;
+ if(g.passes>=4)g.winner='blocked';
+ else g.turn=nextPlayer(g.turn);
+ await update(r,g);
+};
+window.copyCode=async()=>{
+ try{await navigator.clipboard.writeText(roomId);alert('تم نسخ الكود')}catch{alert('كود الغرفة: '+roomId)}
+};
+window.leaveRoom=async()=>{
+ if(roomId&&user){
+  await remove(ref(db,'rooms/'+roomId+'/players/'+user.uid));
+ }
+ if(unsubscribe)unsubscribe();
+ unsubscribe=null;roomId=null;roomData=null;ready=false;show('home');
+};
+onValue;
+if(configured){
+ app=initializeApp(firebaseConfig);auth=getAuth(app);db=getDatabase(app);
+ $('connection').textContent='جاري الاتصال بالسيرفر...';
+ onAuthStateChanged(auth,async u=>{
+  if(u){user=u;$('connection').textContent='متصل بالسيرفر ✓';}
+  else{try{await signInAnonymously(auth)}catch(e){$('connection').textContent='فشل الاتصال: '+e.message}}
+ });
+}else{
+ $('connection').textContent='أضف إعدادات Firebase لتشغيل الأونلاين';
 }
-
-function renderMinistries(){
-document.getElementById('ministriesList').innerHTML=MINISTRIES.map(m=>{
-let winner=ministers[m.name];
-return `<div class="panel p-5">
-<div class="text-3xl mb-3">${m.icon}</div>
-<h3 class="gold font-bold text-lg">${esc(m.name)}</h3>
-<p class="text-sm muted mt-2">${esc(m.desc)}</p>
-<div class="border-t border-slate-600 mt-4 pt-3 text-sm">
-${winner?`<b>${esc(winner.name)}</b><p class="text-xs text-emerald-400 mt-1">🏆 وزير منتخب</p>`:'<span class="muted">لم يُنتخب وزير لهذه الوزارة بعد</span>'}
-</div>
-</div>`;
-}).join('');
-}
-
-// ELECTIONS
-function initializeElection(){
-let end=Number(localStorage.getItem(K.end));
-if(!end){
-end=Date.now()+86400000;
-localStorage.setItem(K.end,String(end));
-}
-if(timerInterval)clearInterval(timerInterval);
-updateTimer();
-timerInterval=setInterval(updateTimer,1000);
-}
-function updateTimer(){
-let end=Number(localStorage.getItem(K.end));
-let rem=end-Date.now();
-if(rem<=0){
-document.getElementById('timer').textContent='انتهت الجولة';
-finishElection();
-return;
-}
-let h=Math.floor(rem/3600000),m=Math.floor(rem%3600000/60000),s=Math.floor(rem%60000/1000);
-document.getElementById('timer').textContent=[h,m,s].map(x=>String(x).padStart(2,'0')).join(':');
-}
-
-document.getElementById('candidateForm').addEventListener('submit',e=>{
-e.preventDefault();
-let u=currentCitizen();
-if(!u){alert('أنشئ ملف مواطن أولاً');return}
-if(Date.now()>=Number(localStorage.getItem(K.end))){alert('انتهى وقت الترشح');return}
-let ministry=document.getElementById('candidateMinistry').value;
-let program=document.getElementById('candidateProgram').value.trim();
-if(candidates.some(c=>c.citizenId===u.id&&c.ministry===ministry)){
-alert('لقد ترشحت لهذه الوزارة بالفعل');return;
-}
-candidates.push({id:'C'+Date.now(),citizenId:u.id,name:u.name,ministry,program,votes:0});
-put(K.candidates,candidates);
-e.target.reset();
-refresh();
-alert('تم تقديم طلب الترشح بنجاح');
-});
-
-function renderCandidates(){
-let el=document.getElementById('candidatesList');
-let finished=localStorage.getItem(K.finished)==='yes';
-el.innerHTML=candidates.length?candidates.map(c=>{
-let already=currentId&&votes[currentId]!==undefined;
-return `<div class="bg-slate-900 p-4 rounded-xl border border-slate-700">
-<div class="flex justify-between gap-2"><b class="gold">${esc(c.name)}</b><span class="badge">${esc(c.ministry)}</span></div>
-<p class="text-sm text-slate-300 mt-2">${esc(c.program)}</p>
-<div class="flex justify-between items-center mt-3">
-<span class="text-xs muted">🗳️ ${c.votes} صوت</span>
-<button class="btn btn-gold text-xs" ${!currentId||already||finished?'disabled':''} onclick="vote('${c.id}')">${already?'تم التصويت':finished?'انتهت الجولة':'تصويت'}</button>
-</div></div>`;
-}).join(''):'<p class="muted text-sm">لا يوجد مرشحون حتى الآن. كن أول المرشحين!</p>';
-document.getElementById('nextElectionBtn').classList.toggle('hidden',!finished);
-}
-
-function vote(id){
-if(!currentId){alert('سجل مواطناً أولاً');return}
-if(Date.now()>=Number(localStorage.getItem(K.end))){alert('انتهت الجولة');return}
-if(votes[currentId]!==undefined){alert('لقد أدليت بصوتك بالفعل');return}
-let c=candidates.find(x=>x.id===id);
-if(!c)return;
-c.votes++;
-votes[currentId]=id;
-put(K.candidates,candidates);
-put(K.votes,votes);
-renderCandidates();
-alert('تم تسجيل صوتك!');
-}
-
-function finishElection(){
-if(localStorage.getItem(K.finished)==='yes')return;
-localStorage.setItem(K.finished,'yes');
-MINISTRIES.forEach(m=>{
-let list=candidates.filter(c=>c.ministry===m.name);
-if(list.length){
-list.sort((a,b)=>b.votes-a.votes);
-ministers[m.name]={name:list[0].name,citizenId:list[0].citizenId,term:Date.now()};
-}
-});
-put(K.ministers,ministers);
-renderMinistries();
-renderCandidates();
-alert('انتهت الجولة الانتخابية وتم إعلان الفائزين.');
-}
-
-function startNewElection(){
-if(!confirm('بدء جولة جديدة؟ سيتم تصفير أصوات المرشحين السابقين.'))return;
-candidates=[];
-votes={};
-localStorage.removeItem(K.finished);
-put(K.candidates,candidates);
-put(K.votes,votes);
-localStorage.setItem(K.end,String(Date.now()+86400000));
-initializeElection();
-refresh();
-alert('بدأت جولة انتخابية جديدة لمدة 24 ساعة.');
-}
-
-// MESSAGES
-document.getElementById('messageForm').addEventListener('submit',e=>{
-e.preventDefault();
-let u=currentCitizen();
-if(!u){alert('يجب إنشاء ملف مواطن لإرسال الرسائل');return}
-messages.push({
-id:'M'+Date.now(),
-citizenId:u.id,
-name:u.name,
-ministry:document.getElementById('messageMinistry').value,
-subject:document.getElementById('messageSubject').value.trim(),
-body:document.getElementById('messageBody').value.trim(),
-reply:'',
-status:'وصل إلى الوزارة',
-date:new Date().toLocaleString('ar-EG')
-});
-put(K.messages,messages);
-e.target.reset();
-renderMyMessages();
-alert('تم إرسال رسالتك إلى الوزارة المختصة.');
-});
-
-function renderMyMessages(){
-let u=currentCitizen();
-let list=document.getElementById('myMessages');
-if(!u){list.innerHTML='<p class="muted text-sm">سجّل الدخول لعرض مراسلاتك.</p>';return}
-let mine=messages.filter(m=>m.citizenId===u.id);
-list.innerHTML=mine.length?mine.slice().reverse().map(m=>`
-<div class="bg-slate-900 p-4 rounded-xl">
-<b class="gold">${esc(m.ministry)}</b>
-<p class="font-bold mt-2">${esc(m.subject)}</p>
-<p class="text-sm text-slate-300 mt-2">${esc(m.body)}</p>
-<p class="text-xs muted mt-2">${esc(m.date)} • ${esc(m.status)}</p>
-${m.reply?`<div class="mt-3 border-r-2 border-emerald-500 pr-3"><b class="text-emerald-400 text-sm">رد الوزارة</b><p class="text-sm mt-1">${esc(m.reply)}</p></div>`:'<p class="text-xs text-amber-400 mt-2">بانتظار رد الوزارة</p>'}
-</div>`).join(''):'<p class="muted text-sm">ليس لديك مراسلات بعد.</p>';
-}
-
-function renderMinisterPanel(){
-let u=currentCitizen();
-let ministry=currentMinisterMinistry();
-let el=document.getElementById('ministerContent');
-if(!u){el.innerHTML='أنشئ ملف مواطن وسجل الدخول أولاً.';return}
-if(!ministry){el.innerHTML='<p class="muted">هذا الحساب ليس مرتبطاً بوزير منتخب حالياً. تظهر لوحة الوزير فقط لحساب المواطن الفائز بالانتخابات.</p>';return}
-let inbox=messages.filter(m=>m.ministry===ministry.name);
-el.innerHTML=`<h3 class="gold text-xl font-bold mb-4">${esc(ministry.name)} • ${esc(u.name)}</h3>
-<p class="text-sm text-emerald-400 mb-4">🏆 حساب الوزير المنتخب</p>
-${inbox.length?inbox.map(m=>`
-<div class="bg-slate-900 p-4 rounded-xl mb-4">
-<b>${esc(m.subject)}</b>
-<p class="text-xs muted mt-1">من المواطن: ${esc(m.name)}</p>
-<p class="text-sm text-slate-300 mt-3">${esc(m.body)}</p>
-<p class="text-xs muted mt-2">${esc(m.date)} • ${esc(m.status)}</p>
-<textarea id="reply-${m.id}" rows="2" class="mt-3" placeholder="اكتب رد الوزارة...">${esc(m.reply||'')}</textarea>
-<button class="btn btn-green mt-2" onclick="replyMessage('${m.id}')">إرسال رد الوزارة</button>
-</div>`).join(''):'<p class="muted text-sm">لا توجد رسائل لهذه الوزارة حتى الآن.</p>'}`;
-}
-
-function replyMessage(id){
-let u=currentCitizen();
-let ministry=currentMinisterMinistry();
-if(!u||!ministry){alert('ليس لديك صلاحية الوزير');return}
-let m=messages.find(x=>x.id===id);
-if(!m||m.ministry!==ministry.name)return;
-let reply=document.getElementById('reply-'+id).value.trim();
-if(!reply){alert('اكتب الرد أولاً');return}
-m.reply=reply;
-m.status='تم الرد من الوزارة';
-put(K.messages,messages);
-renderMinisterPanel();
-alert('تم إرسال الرد إلى المواطن.');
-}
-
-document.addEventListener('DOMContentLoaded',()=>{
-refresh();
-initializeElection();
-});
+const originalShow=show;
+show=function(id){originalShow(id);if(id==='game')renderGame()};
+if(myName){show('home');$('playerName').textContent=myName}else show('login');
 </script>
 </body>
 </html>
